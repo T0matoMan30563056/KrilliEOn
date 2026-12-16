@@ -1,0 +1,26 @@
+{
+  "name": "krillieon",
+  "version": "1.0.0",
+  "description": "KrilliEOn — Local multiplayer Kahoot x Krillion.io party trivia web app for Elevorganisasjonen",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"node --watch server/index.js\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "build:odg": "npm run build && node scripts/build-odg.mjs",
+    "install:all": "npm install && npm --prefix client install",
+    "test": "node --test server/__tests__/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "postject": "^1.0.0-alpha.6"
+  }
+}

@@ -1,0 +1,262 @@
+:root {
+  --px-bg-abyss: #020813;
+  --px-bg-deep: #061529;
+  --px-bg-mid: #0b2442;
+  --px-bg-surface: #0e4a6e;
+  --px-border-light: #38bdf8;
+  --px-border-cyan: #00f5d4;
+  --px-coral: #ff6b4a;
+  --px-coral-dark: #b83218;
+  --px-cyan-dark: #009985;
+  --px-shadow: #020813;
+}
+
+* {
+  border-radius: 0px !important;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  background-color: var(--px-bg-abyss);
+  overflow-x: hidden;
+  font-family: 'Silkscreen', 'VT323', monospace;
+}
+
+svg,
+canvas,
+img,
+.pixel-crisp {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Stepped dithered underwater color bands (no smooth gradients) */
+.pixel-ocean-backdrop {
+  background-color: var(--px-bg-abyss);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 245, 212, 0.03) 0px,
+      rgba(0, 245, 212, 0.03) 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+    linear-gradient(
+      180deg,
+      #0e4a6e 0%,
+      #0e4a6e 12%,
+      #0b3556 12%,
+      #0b3556 28%,
+      #082442 28%,
+      #082442 52%,
+      #05162d 52%,
+      #05162d 76%,
+      #020813 76%,
+      #020813 100%
+    );
+}
+
+.pixel-ocean-shaft {
+  background-image:
+    repeating-conic-gradient(#061d38 0% 25%, transparent 0% 50%),
+    linear-gradient(
+      180deg,
+      #146c8e 0%,
+      #146c8e 15%,
+      #0d4769 15%,
+      #0d4769 32%,
+      #092d52 32%,
+      #092d52 55%,
+      #051936 55%,
+      #051936 78%,
+      #020813 78%,
+      #020813 100%
+    );
+  background-size: 8px 8px, 100% 100%;
+}
+
+/* Tactile stepped pixel panels */
+.pixel-panel {
+  background-color: #071930;
+  border: 3px solid #38bdf8;
+  box-shadow: 4px 4px 0px #020813;
+}
+
+.pixel-panel-bright {
+  background-color: #0a2240;
+  border: 3px solid #00f5d4;
+  box-shadow: 5px 5px 0px #020813;
+}
+
+.pixel-panel-coral {
+  background-color: #091d38;
+  border: 3px solid #ff6b4a;
+  box-shadow: 5px 5px 0px #020813;
+}
+
+/* Chunky 8-bit/16-bit arcade buttons */
+.pixel-btn {
+  position: relative;
+  border: 3px solid #020813;
+  box-shadow:
+    inset 3px 3px 0px rgba(255, 255, 255, 0.38),
+    inset -3px -3px 0px rgba(0, 0, 0, 0.42),
+    4px 4px 0px #020813;
+  transition: transform 60ms steps(2);
+  cursor: pointer;
+}
+
+.pixel-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow:
+    inset 2px 2px 0px rgba(0, 0, 0, 0.35),
+    2px 2px 0px #020813;
+}
+
+.pixel-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pixel-btn-coral {
+  background-color: #ff6b4a;
+  color: #ffffff;
+}
+
+.pixel-btn-cyan {
+  background-color: #00f5d4;
+  color: #020813;
+}
+
+.pixel-btn-slate {
+  background-color: #103259;
+  color: #e2e8f0;
+  border-color: #38bdf8;
+}
+
+/* Crisp pixel input */
+.pixel-input {
+  background-color: #020813;
+  border: 3px solid #38bdf8;
+  box-shadow: inset 3px 3px 0px rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+}
+
+.pixel-input:focus {
+  outline: none;
+  border-color: #00f5d4;
+}
+
+/* Stepped pixel animations (NO smooth easing) */
+@keyframes pixelBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.pixel-bob {
+  animation: pixelBob 0.8s steps(2) infinite;
+}
+
+@keyframes pixelSwimX {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(6px, -4px);
+  }
+  50% {
+    transform: translate(10px, 0px);
+  }
+  75% {
+    transform: translate(4px, 4px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+
+.pixel-swim {
+  animation: pixelSwimX 2.4s steps(4) infinite;
+}
+
+@keyframes pixelFrameA {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixelFrameB {
+  0%, 49% {
+    opacity: 0;
+  }
+  50%, 100% {
+    opacity: 1;
+  }
+}
+
+.pixel-frame-a {
+  animation: pixelFrameA 0.55s steps(1) infinite;
+}
+
+.pixel-frame-b {
+  animation: pixelFrameB 0.55s steps(1) infinite;
+}
+
+@keyframes pixelBubbleRise {
+  0% {
+    transform: translateY(0px);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(-105vh);
+    opacity: 0;
+  }
+}
+
+.pixel-bubble {
+  animation: pixelBubbleRise linear infinite;
+  animation-timing-function: steps(24);
+}
+
+@keyframes pixelWrongShake {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+  75% {
+    transform: translateX(-4px);
+  }
+}
+
+.pixel-wrong-shake {
+  animation: pixelWrongShake 0.28s steps(4) 1;
+}
+
+.host-viewport-lock {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}

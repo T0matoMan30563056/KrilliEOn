@@ -1,0 +1,893 @@
+{
+  "id": "eo-oslo-intro",
+  "title": "EO Oslo Skolebesøk — Dypdykket",
+  "description": "En blanding av elevdemokrati, Osloskolen og allmennkunnskap laget for Elevorganisasjonen i Oslo.",
+  "language": "no",
+  "createdAt": "2026-12-13T12:00:00.000Z",
+  "updatedAt": "2026-12-15T12:09:10.645Z",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nevn en videregående skole i Oslo",
+      "timeLimit": 25,
+      "answers": [
+        {
+          "text": "Oslo katedralskole",
+          "aliases": [
+            "Katta",
+            "Katedralskolen"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Elvebakken videregående skole",
+          "aliases": [
+            "Elvebakken",
+            "Bakken",
+            "Elvebakken vgs"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Nydalen videregående skole",
+          "aliases": [
+            "Nydalen",
+            "Nydalen vgs"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Edvard Munch videregående skole",
+          "aliases": [
+            "Edvard Munch",
+            "Munch",
+            "EM vgs"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Blindern videregående skole",
+          "aliases": [
+            "Blindern",
+            "Blindern vgs"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Foss videregående skole",
+          "aliases": [
+            "Foss",
+            "Foss vgs"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Hartvig Nissens skole",
+          "aliases": [
+            "Nissen",
+            "Hartvig Nissen",
+            "Hartvig"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Ullern videregående skole",
+          "aliases": [
+            "Ullern",
+            "Ullern vgs"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Valle Hovin videregående skole",
+          "aliases": [
+            "Valle Hovin",
+            "Valle Hovin vgs",
+            "Vallhall"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Lambertseter videregående skole",
+          "aliases": [
+            "Lambertseter",
+            "Lambertseter vgs"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Stovner videregående skole",
+          "aliases": [
+            "Stovner",
+            "Stovner vgs"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Kuben videregående skole",
+          "aliases": [
+            "Kuben",
+            "Kuben vgs"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Kongshavn videregående skole",
+          "aliases": [
+            "Kongshavn",
+            "Kongshavn vgs"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Etterstad videregående skole",
+          "aliases": [
+            "Etterstad",
+            "Etterstad vgs"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Hellerud videregående skole",
+          "aliases": [
+            "Hellerud",
+            "Hellerud vgs"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Hersleb videregående skole",
+          "aliases": [
+            "Hersleb",
+            "Hersleb vgs"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Bjerke videregående skole",
+          "aliases": [
+            "Bjerke",
+            "Bjerke vgs"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Fyrstikkalleen skole",
+          "aliases": [
+            "F21",
+            "Fyrstikkalleen"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Oslo Handelsgymnasium",
+          "aliases": [
+            "OHG",
+            "Handelsgym"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Persbråten videregående skole",
+          "aliases": [
+            "Persbråten",
+            "Persbråten vgs"
+          ],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Bjørnholt videregående skole",
+          "aliases": [
+            "Bjørnholt",
+            "Bjørnholt vgs"
+          ],
+          "tier": "one_in_a_krillieon"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Nevn en rettighet elever har på skolen",
+      "timeLimit": 25,
+      "answers": [
+        {
+          "text": "Trygt og godt skolemiljø",
+          "aliases": [
+            "Skolemiljø",
+            "Ikke bli mobbet",
+            "Trygt skolemiljø",
+            "Godt skolemiljø"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Elevråd",
+          "aliases": [
+            "Rett til elevråd",
+            "Medvirkning",
+            "Elevmedvirkning",
+            "Si sin mening"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Gratis skolebøker",
+          "aliases": [
+            "Gratis læremidler",
+            "Gratis utstyr",
+            "Gratis undervisning"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Klage på karakter",
+          "aliases": [
+            "Klage på karakterer",
+            "Begrunnelse for karakter",
+            "Karakterklage"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Tilpasset opplæring",
+          "aliases": [
+            "Tilrettelegging",
+            "Spesialundervisning"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Helsesykepleier",
+          "aliases": [
+            "Skolehelsetjeneste",
+            "Helsesøster"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Ytringsfrihet",
+          "aliases": [
+            "Politisk fravær",
+            "Organisasjonsfrihet",
+            "Streikerett"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Varsel om nedsatt karakter",
+          "aliases": [
+            "Varselbrev",
+            "Forhåndsvarsel",
+            "Varsel om ikke vurdert",
+            "Varsel om IV"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Rett til pause",
+          "aliases": [
+            "Friminutt",
+            "Pauser",
+            "Spisepause"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Taushetsplikt hos rådgiver",
+          "aliases": [
+            "Personvern",
+            "Taushetsplikt"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Rett til å få tilbake prøver",
+          "aliases": [
+            "Underveisvurdering",
+            "Tilbakemelding",
+            "Halvårsvurdering"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Fritak fra sidemål",
+          "aliases": [
+            "Fritak fra kroppsøving",
+            "Fritak fra vurdering"
+          ],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Skoleskyss",
+          "aliases": [
+            "Gratis skoleskyss"
+          ],
+          "tier": "one_in_a_krillieon"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Nevn et land i Europa",
+      "timeLimit": 20,
+      "answers": [
+        {
+          "text": "Norge",
+          "aliases": [
+            "Norway"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Sverige",
+          "aliases": [
+            "Sweden"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Danmark",
+          "aliases": [
+            "Denmark"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Tyskland",
+          "aliases": [
+            "Germany"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Frankrike",
+          "aliases": [
+            "France"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Spania",
+          "aliases": [
+            "Spain"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Italia",
+          "aliases": [
+            "Italy"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Storbritannia",
+          "aliases": [
+            "England",
+            "UK",
+            "United Kingdom"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Polen",
+          "aliases": [
+            "Poland"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Nederland",
+          "aliases": [
+            "Holland",
+            "Netherlands"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Portugal",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Sveits",
+          "aliases": [
+            "Switzerland"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Østerrike",
+          "aliases": [
+            "Austria"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Kroatia",
+          "aliases": [
+            "Croatia"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Tsjekkia",
+          "aliases": [
+            "Czechia",
+            "Czech Republic"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Slovenia",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Estland",
+          "aliases": [
+            "Estonia"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Latvia",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Litauen",
+          "aliases": [
+            "Lithuania"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Malta",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Andorra",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Liechtenstein",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "San Marino",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Moldova",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Hellas",
+          "aliases": [
+            "Greece",
+            "GR"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Romania",
+          "aliases": [
+            "RO"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Ungarn",
+          "aliases": [
+            "Hungary",
+            "HU"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Monaco",
+          "aliases": [
+            "MC"
+          ],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Finland",
+          "aliases": [
+            "Suomi"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Island",
+          "aliases": [
+            "Island"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Montenegro",
+          "aliases": [
+            "Montenegro"
+          ],
+          "tier": "one_in_a_krillieon"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Nevn noe man kan gjøre i et elevråd eller på Elevtinget",
+      "timeLimit": 25,
+      "answers": [
+        {
+          "text": "Stemme",
+          "aliases": [
+            "Votere",
+            "Avstemning",
+            "Stemme over saker"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Debattere",
+          "aliases": [
+            "Diskutere",
+            "Holde tale",
+            "Ta ordet",
+            "Debatt"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Arrangere temadag",
+          "aliases": [
+            "Skolefest",
+            "Elevkveld",
+            "Arrangement",
+            "Ball"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Fremme forslag",
+          "aliases": [
+            "Skrive forslag",
+            "Endringsforslag",
+            "Resolusjon"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Velge styre",
+          "aliases": [
+            "Valg",
+            "Velge leder",
+            "Velge elevrådsleder"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Møte rektor",
+          "aliases": [
+            "Snakke med ledelsen",
+            "Skolemiljøutvalg",
+            "SMU"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Klage på kantina",
+          "aliases": [
+            "Bedre kantinemat",
+            "Skolemat",
+            "Mikrobølgeovn"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Vedta politikk",
+          "aliases": [
+            "Prinsipprogram",
+            "Arbeidsprogram",
+            "Politisk plattform"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Representere klassen",
+          "aliases": [
+            "Tillitsvalgt",
+            "Snakke for elevene"
+          ],
+          "tier": "rare"
+        },
+        {
+          "text": "Delta på Operasjon Dagsverk",
+          "aliases": [
+            "OD",
+            "OD-dagen",
+            "Solidaritetsaksjon"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Be om gratis bind og tamponger",
+          "aliases": [
+            "Menstruasjonsprodukter",
+            "Gratis bind"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Stille til sentralstyret",
+          "aliases": [
+            "Sentralstyret",
+            "Landsstyret"
+          ],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Bruke dagsorden og forretningsorden",
+          "aliases": [
+            "Forretningsorden",
+            "Sakspapirer",
+            "Tegn på talerlista"
+          ],
+          "tier": "one_in_a_krillieon"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Nevn en T-banestasjon eller et sted langs T-banen i Oslo",
+      "timeLimit": 25,
+      "answers": [
+        {
+          "text": "Jernbanetorget",
+          "aliases": [
+            "Oslo S",
+            "Sentralstasjonen"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Nationaltheatret",
+          "aliases": [
+            "Nat",
+            "National"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Majorstuen",
+          "aliases": [
+            "Majorstua"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Stortinget",
+          "aliases": [],
+          "tier": "plankton"
+        },
+        {
+          "text": "Tøyen",
+          "aliases": [],
+          "tier": "schooler"
+        },
+        {
+          "text": "Grønland",
+          "aliases": [],
+          "tier": "schooler"
+        },
+        {
+          "text": "Carl Berners plass",
+          "aliases": [
+            "Carl Berner"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Nydalen",
+          "aliases": [],
+          "tier": "schooler"
+        },
+        {
+          "text": "Blindern",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Forskningsparken",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Helsfyr",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Brynseng",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Sinsen",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Mortensrud",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Vestli",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Frognerseteren",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Ellingsrudåsen",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Sognsvann",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Kolsås",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Røa",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Gulleråsen",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Vettakollen",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "Hasle",
+          "aliases": [],
+          "tier": "deep_cut"
+        }
+      ]
+    },
+    {
+      "id": "q6-1797336497968",
+      "prompt": "nevn et programeringsspråk",
+      "timeLimit": 25,
+      "answers": [
+        {
+          "text": "Python",
+          "aliases": [
+            "py"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "Java",
+          "aliases": [],
+          "tier": "plankton"
+        },
+        {
+          "text": "JavaScript",
+          "aliases": [
+            "js"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "text": "C++",
+          "aliases": [
+            "cpp"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "C#",
+          "aliases": [
+            "csharp",
+            "c sharp"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "HTML",
+          "aliases": [],
+          "tier": "schooler"
+        },
+        {
+          "text": "PHP",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Ruby",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "Swift",
+          "aliases": [],
+          "tier": "rare"
+        },
+        {
+          "text": "TypeScript",
+          "aliases": [
+            "ts"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Kotlin",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Rust",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Go",
+          "aliases": [
+            "golang"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Assembly",
+          "aliases": [
+            "asm"
+          ],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Brainfuck",
+          "aliases": [],
+          "tier": "one_in_a_krillieon"
+        },
+        {
+          "text": "C",
+          "aliases": [
+            "c lang"
+          ],
+          "tier": "schooler"
+        },
+        {
+          "text": "Haskell",
+          "aliases": [],
+          "tier": "deep_cut"
+        },
+        {
+          "text": "Fortran",
+          "aliases": [],
+          "tier": "deep_cut"
+        }
+      ]
+    }
+  ]
+}
